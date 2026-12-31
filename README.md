@@ -2,6 +2,12 @@
 
 Static landing page for SeruPing, messaging automation for Singapore SMEs.
 
+> **This repo is public** (GitHub mirror `seruping/website`, required for Netlify's free
+> plan to build it). Never commit secrets, tokens or private notes here.
+
+Source of truth is Forgejo `Seruping/website`; every push is mirrored to GitHub, and
+Netlify deploys `main` from there.
+
 ## Layout
 
 - `public/`: everything Netlify publishes (`index.html`, `thanks.html`, icons, `og-image.png`)
